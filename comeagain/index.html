@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="Author" content="Emmanuel Enne">
+    <meta name="Description" content="Come Again's Restaurant Home Page">
+    <title>Come Again | Luxury Nigerian Dining Experience</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <div id="toast-container"></div>
+
+    <header id="header">
+        <div class="container">
+            <nav>
+                <div class="logo-brand">
+                    <img src="https://res.cloudinary.com/dwrcqtkjc/image/upload/f_auto,q_auto,w_800/logo_efobbq.png" alt="Come again logo" class="logo-icon">
+                    <div class="brand-name">Come<span>Again</span></div>
+                </div>
+                <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle navigation">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="contact.html#reservation" class="btn">Reserve Table</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <div class="nav-overlay" id="navOverlay"></div>
+
+    <main>
+        <!-- Hero -->
+        <section id="home" class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h1>Come Again</h1>
+                    <p>Experience luxury Nigerian cuisine reimagined. Where traditional flavors meet contemporary elegance in an atmosphere that invites you to come again and again.</p>
+                    <div class="hero-btns">
+                        <a href="menu.html" class="btn">Explore Our Menu</a>
+                        <a href="contact.html#reservation" class="btn btn-secondary">Book a Table</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About -->
+        <section class="about">
+            <div class="container">
+                <div class="about-content">
+                    <div class="about-text animate-on-scroll slide-left">
+                        <h2>Our Story</h2>
+                        <p>Founded in Lagos and now bringing authentic Nigerian luxury dining to the world, Come Again celebrates the rich culinary heritage of Nigeria with a modern, sophisticated twist.</p>
+                        <p>Our award-winning chefs blend traditional recipes passed down through generations with contemporary techniques, creating dishes that honor our roots while exciting the modern palate.</p>
+                        <p>Every ingredient tells a story — from palm oil sourced from small farms in the Niger Delta to spices carefully selected from local markets. We believe in sustainability, community, and creating memorable experiences that keep guests coming back.</p>
+                    </div>
+                    <div class="about-image animate-on-scroll slide-right">
+                        <img src="https://res.cloudinary.com/dwrcqtkjc/image/upload/f_auto,q_auto,w_800/our-story_jjystp.png" alt="our story" loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features -->
+        <section class="features">
+            <div class="container">
+                <div class="section-title animate-on-scroll">
+                    <h2>Why Dine With Us</h2>
+                    <p>Experience the unique elements that make Come Again a destination for luxury Nigerian dining</p>
+                </div>
+                <div class="features-grid">
+                    <div class="feature-card animate-on-scroll" data-delay="100">
+                        <div class="feature-icon"><i class="fas fa-seedling"></i></div>
+                        <h3>Farm-to-Table</h3>
+                        <p>We source ingredients directly from Nigerian farms, ensuring freshness while supporting local agriculture.</p>
+                    </div>
+                    <div class="feature-card animate-on-scroll" data-delay="200">
+                        <div class="feature-icon"><i class="fas fa-wine-glass-alt"></i></div>
+                        <h3>Curated Wine Pairings</h3>
+                        <p>Our sommelier has carefully selected wines to complement the bold flavors of Nigerian cuisine.</p>
+                    </div>
+                    <div class="feature-card animate-on-scroll" data-delay="300">
+                        <div class="feature-icon"><i class="fas fa-award"></i></div>
+                        <h3>Award-winning</h3>
+                        <p>Recognized by the African Culinary Institute as a leader in modern Nigerian fine dining.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats Counter -->
+        <section class="stats-section">
+            <div class="container">
+                <div class="stats-grid">
+                    <div class="stat-item animate-on-scroll scale-in" data-delay="100">
+                        <span class="stat-number" data-target="12">0</span>
+                        <span class="stat-label">Years of Excellence</span>
+                    </div>
+                    <div class="stat-item animate-on-scroll scale-in" data-delay="200">
+                        <span class="stat-number" data-target="50000" data-suffix="+">0</span>
+                        <span class="stat-label">Happy Guests Served</span>
+                    </div>
+                    <div class="stat-item animate-on-scroll scale-in" data-delay="300">
+                        <span class="stat-number" data-target="48">0</span>
+                        <span class="stat-label">Signature Dishes</span>
+                    </div>
+                    <div class="stat-item animate-on-scroll scale-in" data-delay="400">
+                        <span class="stat-number" data-target="7">0</span>
+                        <span class="stat-label">Awards Won</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Menu Preview -->
+        <section class="menu-preview">
+            <div class="container">
+                <div class="section-title animate-on-scroll">
+                    <h2>Signature Dishes</h2>
+                    <p>A taste of our celebrated Nigerian-inspired creations</p>
+                </div>
+                <div class="menu-items">
+                    <div class="menu-item animate-on-scroll" data-delay="100">
+                        <div class="menu-item-img">
+                            <img src="https://res.cloudinary.com/dwrcqtkjc/image/upload/f_auto,q_auto,w_800/j0ll0f_heva7m.png" alt="Jollof Rice with plantains" loading="lazy">
+                        </div>
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h3 class="menu-item-title">Gold Coast Jollof</h3>
+                                <span class="menu-item-price">₦7,500</span>
+                            </div>
+                            <p>Our signature jollof rice prepared with aged basmati, smoked tomatoes, and a hint of Nigerian spices, served with fried plantains.</p>
+                        </div>
+                    </div>
+                    <div class="menu-item animate-on-scroll" data-delay="200">
+                        <div class="menu-item-img">
+                            <img src="https://res.cloudinary.com/dwrcqtkjc/image/upload/f_auto,q_auto,w_800/suya_vhieni.png" alt="Peppered Suya Skewers" loading="lazy">
+                        </div>
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h3 class="menu-item-title">Peppered Suya Skewers</h3>
+                                <span class="menu-item-price">₦9,800</span>
+                            </div>
+                            <p>Premium beef marinated in traditional suya spices, grilled over open flame, and served with fresh onion salad and our secret dipping sauce.</p>
+                        </div>
+                    </div>
+                    <div class="menu-item animate-on-scroll" data-delay="300">
+                        <div class="menu-item-img">
+                            <img src="https://res.cloudinary.com/dwrcqtkjc/image/upload/f_auto,q_auto,w_800/stew_lhwus2.png" alt="Fisherman's Stew" loading="lazy">
+                        </div>
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h3 class="menu-item-title">Fisherman's Stew</h3>
+                                <span class="menu-item-price">₦12,500</span>
+                            </div>
+                            <p>A rich seafood medley of prawns, calamari, and sea bass in a fragrant pepper broth with traditional Nigerian spices.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-cta animate-on-scroll">
+                    <a href="menu.html" class="btn">View Full Menu</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section class="testimonials">
+            <div class="container">
+                <div class="section-title animate-on-scroll">
+                    <h2>Guest Experiences</h2>
+                    <p>What our valued guests say about their time at Come Again</p>
+                </div>
+                <div class="testimonial-grid">
+                    <div class="testimonial-card animate-on-scroll" data-delay="100">
+                        <div class="testimonial-text">
+                            <p>"The best Nigerian dining experience I've had outside of Lagos. The Gold Coast Jollof brought me right back to my childhood, but elevated to a whole new level of sophistication."</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">
+                                <img src="https://res.cloudinary.com/dwrcqtkjc/image/upload/f_auto,q_auto,w_800/profile-4_qxmtl9.jpg" alt="profile image" loading="lazy">
+                            </div>
+                            <div class="author-info">
+                                <p style="color:var(--cream);font-size:1rem;margin-bottom:0;">Amina Okoro</p>
+                                <p style="font-size:.85rem;color:rgba(255,253,208,.6);margin-bottom:0;">Food Critic, Taste of Africa Magazine</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card animate-on-scroll" data-delay="200">
+                        <div class="testimonial-text">
+                            <p>"Come Again has redefined luxury Nigerian cuisine. The atmosphere, service, and most importantly, the food, create an unforgettable experience. We've already booked our next visit!"</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">
+                                <img src="https://res.cloudinary.com/dwrcqtkjc/image/upload/f_auto,q_auto,w_800/profile_rk0qnz.jpg" alt="profile image" loading="lazy">
+                            </div>
+                            <div class="author-info">
+                                <p style="color:var(--cream);font-size:1rem;margin-bottom:0;">Chijioke Nwosu</p>
+                                <p style="font-size:.85rem;color:rgba(255,253,208,.6);margin-bottom:0;">Regular Guest</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card animate-on-scroll" data-delay="300">
+                        <div class="testimonial-text">
+                            <p>"As an international food blogger, I've dined in over 30 countries. Come Again offers an unparalleled fusion of authentic Nigerian flavors with Michelin-star presentation. Simply extraordinary."</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">
+                                <img src="https://res.cloudinary.com/dwrcqtkjc/image/upload/f_auto,q_auto,w_800/profile-3_pqgrrx.jpg" alt="profile image" loading="lazy">
+                            </div>
+                            <div class="author-info">
+                                <p style="color:var(--cream);font-size:1rem;margin-bottom:0;">Sonita Johnson</p>
+                                <p style="font-size:.85rem;color:rgba(255,253,208,.6);margin-bottom:0;">International Food Blogger</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <h3>Come Again</h3>
+                    <p>Luxury Nigerian dining reimagined. Where traditional flavors meet contemporary elegance.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="TripAdvisor"><i class="fab fa-tripadvisor"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="menu.html">Menu</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="contact.html#reservation">Make a Reservation</a></li>
+                        <li><a href="contact.html#location">Visit Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Opening Hours</h3>
+                    <p><strong>Monday – Thursday:</strong> 5:00 PM – 10:00 PM</p>
+                    <p><strong>Friday – Saturday:</strong> 4:30 PM – 11:00 PM</p>
+                    <p><strong>Sunday:</strong> 4:00 PM – 9:00 PM</p>
+                    <p><strong>Brunch:</strong> Sat & Sun 11:00 AM – 3:00 PM</p>
+                </div>
+                <div class="footer-col">
+                    <h3>Newsletter</h3>
+                    <p>Subscribe for special events, new menu items, and exclusive offers.</p>
+                    <form class="newsletter-form" id="newsletterForm">
+                        <input type="email" placeholder="Your Email Address" required aria-label="Email for newsletter">
+                        <button type="submit" class="btn btn-secondary">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 Come Again Restaurant. All rights reserved. | Designed with <i class="fas fa-heart" style="color:var(--primary-gold);"></i> for Nigerian culinary excellence</p>
+            </div>
+        </div>
+    </footer>
+
+    <button id="scrollTopBtn" aria-label="Back to top"><i class="fas fa-chevron-up"></i></button>
+
+    <script>
+    /* ── Toast ── */
+    function showToast(msg, type = 'info') {
+        const c = document.getElementById('toast-container');
+        const icons = { info:'fa-bell', success:'fa-check-circle', error:'fa-times-circle' };
+        const t = document.createElement('div');
+        t.className = 'toast' + (type === 'success' ? ' toast-success' : '');
+        t.innerHTML = `<i class="fas ${icons[type]||'fa-bell'} toast-icon"></i><span class="toast-msg">${msg}</span>`;
+        c.appendChild(t);
+        setTimeout(() => { t.classList.add('removing'); t.addEventListener('animationend', () => t.remove()); }, 4000);
+    }
+
+    /* ── Mobile Nav ── */
+    const btn      = document.getElementById('mobileMenuBtn');
+    const nav      = document.getElementById('navLinks');
+    const overlay  = document.getElementById('navOverlay');
+    function openNav()  { nav.classList.add('active'); overlay.classList.add('active'); btn.querySelector('i').className='fas fa-times'; document.body.style.overflow='hidden'; }
+    function closeNav() { nav.classList.remove('active'); overlay.classList.remove('active'); btn.querySelector('i').className='fas fa-bars'; document.body.style.overflow=''; }
+    btn.addEventListener('click', () => nav.classList.contains('active') ? closeNav() : openNav());
+    overlay.addEventListener('click', closeNav);
+    nav.querySelectorAll('a').forEach(a => a.addEventListener('click', closeNav));
+
+    /* ── Header scroll ── */
+    window.addEventListener('scroll', () => document.getElementById('header').classList.toggle('scrolled', scrollY > 80), {passive:true});
+
+    /* ── Scroll to top ── */
+    const stb = document.getElementById('scrollTopBtn');
+    window.addEventListener('scroll', () => stb.classList.toggle('visible', scrollY > 500), {passive:true});
+    stb.addEventListener('click', () => window.scrollTo({top:0,behavior:'smooth'}));
+
+    /* ── Scroll animations ── */
+    new IntersectionObserver((entries, obs) => {
+        entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('animated'); obs.unobserve(e.target); } });
+    }, { threshold: 0.12 }).observe = (function(orig){
+        const io = new IntersectionObserver((entries, obs) => {
+            entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('animated'); obs.unobserve(e.target); }});
+        }, { threshold: 0.12 });
+        document.querySelectorAll('.animate-on-scroll').forEach(el => io.observe(el));
+    })();
+
+    /* ── Stats counters ── */
+    const cObs = new IntersectionObserver((entries, obs) => {
+        entries.forEach(e => {
+            if (!e.isIntersecting) return;
+            obs.unobserve(e.target);
+            const el = e.target, target = +el.dataset.target, suffix = el.dataset.suffix||'', dur = 2000, start = performance.now();
+            (function tick(now) {
+                const p = Math.min((now-start)/dur, 1), v = Math.round((1-Math.pow(1-p,3))*target);
+                el.textContent = v.toLocaleString() + suffix;
+                if (p < 1) requestAnimationFrame(tick);
+            })(performance.now());
+        });
+    }, {threshold: 0.4});
+    document.querySelectorAll('.stat-number[data-target]').forEach(el => cObs.observe(el));
+
+    /* ── Newsletter ── */
+    document.getElementById('newsletterForm').addEventListener('submit', function(e) {
+        e.preventDefault();
+        showToast("You're subscribed! Watch for exclusive offers.", 'success');
+        this.querySelector('input').value = '';
+    });
+    </script>
+</body>
+</html>

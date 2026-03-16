@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Come Again Luxury Nigerian Dining</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <div id="toast-container"></div>
+
+    <header id="header">
+        <div class="container">
+            <nav>
+                <div class="logo-brand">
+                    <img src="https://res.cloudinary.com/dwrcqtkjc/image/upload/f_auto,q_auto,w_800/logo_efobbq.png" alt="logo-icon" class="logo-icon">
+                    <div class="brand-name">Come<span>Again</span></div>
+                </div>
+                <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle navigation">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                    <li><a href="#reservation" class="btn">Reserve Table</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <div class="nav-overlay" id="navOverlay"></div>
+
+    <main>
+        <!-- Contact Hero -->
+        <section class="contact-hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h1>Contact Us</h1>
+                    <p>We look forward to welcoming you to Come Again. Reach out to us for reservations, events, or any inquiries about our luxury Nigerian dining experience.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Content -->
+        <section class="contact-content">
+            <div class="container">
+                <div class="contact-container">
+                    <!-- Contact Info -->
+                    <div class="contact-info animate-on-scroll slide-left">
+                        <h2 id="location">Visit Our Restaurant</h2>
+
+                        <div class="contact-item">
+                            <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                            <div class="contact-details">
+                                <h3>Location</h3>
+                                <p>24A Bourdillon Road, Ikoyi</p>
+                                <p>Lagos, Nigeria</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon"><i class="fas fa-phone"></i></div>
+                            <div class="contact-details">
+                                <h3>Phone Numbers</h3>
+                                <p><a href="tel:+2349031616785" style="color:var(--cream);">+234 (0) 903 161 6785</a></p>
+                                <p><a href="tel:+2349087654321" style="color:var(--cream);">+234 (0) 908 765 4321</a></p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                            <div class="contact-details">
+                                <h3>Email Address</h3>
+                                <p><a href="mailto:info@comeagain.ng" style="color:var(--cream);">info@comeagain.ng</a></p>
+                                <p><a href="mailto:reservations@comeagain.ng" style="color:var(--cream);">reservations@comeagain.ng</a></p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon"><i class="fas fa-clock"></i></div>
+                            <div class="contact-details">
+                                <h3>Opening Hours</h3>
+                                <p><strong>Monday – Thursday:</strong> 5:00 PM – 10:00 PM</p>
+                                <p><strong>Friday – Saturday:</strong> 4:30 PM – 11:00 PM</p>
+                                <p><strong>Sunday:</strong> 4:00 PM – 9:00 PM</p>
+                                <p><strong>Brunch:</strong> Saturday & Sunday 11:00 AM – 3:00 PM</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon"><i class="fas fa-utensils"></i></div>
+                            <div class="contact-details">
+                                <h3>Private Events</h3>
+                                <p>Planning a special celebration or corporate event? Our private dining room accommodates up to 50 guests. Contact our events team at <a href="mailto:events@comeagain.ng" style="color:var(--primary-gold);">events@comeagain.ng</a></p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Send Message Form -->
+                    <div class="contact-form animate-on-scroll slide-right">
+                        <h2>Send Us A Message</h2>
+
+                        <!-- Success message -->
+                        <div class="form-success-msg" id="contactSuccess">
+                            <i class="fas fa-check-circle"></i>
+                            <h3>Message Sent!</h3>
+                            <p>Thank you for reaching out. We'll respond within 24 hours.</p>
+                            <button class="btn btn-outline" id="sendAnotherBtn" style="margin-top:1rem;">Send Another Message</button>
+                        </div>
+
+                        <form id="contactForm">
+                            <div class="form-group">
+                                <label for="form-name">Full Name <span style="color:var(--accent-red);">*</span></label>
+                                <input type="text" id="form-name" class="form-control" placeholder="Your Name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="form-email">Email Address <span style="color:var(--accent-red);">*</span></label>
+                                <input type="email" id="form-email" class="form-control" placeholder="example@gmail.com" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="form-phone">Phone Number</label>
+                                <input type="tel" id="form-phone" class="form-control" placeholder="+234 913 265 1618">
+                            </div>
+                            <div class="form-group">
+                                <label for="form-subject">Subject <span style="color:var(--accent-red);">*</span></label>
+                                <select class="form-control" id="form-subject" required>
+                                    <option value="">Select inquiry type</option>
+                                    <option value="reservation">Table Reservation</option>
+                                    <option value="private">Private Dining</option>
+                                    <option value="event">Special Event</option>
+                                    <option value="corporate">Corporate Booking</option>
+                                    <option value="feedback">Customer Feedback</option>
+                                    <option value="other">Other Inquiry</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="ct-message">Message <span style="color:var(--accent-red);">*</span></label>
+                                <textarea class="form-control" placeholder="Please provide details of your inquiry…" rows="5" id="ct-message" maxlength="500" required></textarea>
+                                <div class="char-counter" id="msgCounter">0 / 500</div>
+                            </div>
+                            <button type="submit" class="btn" style="margin-top:1rem;width:100%;">
+                                <i class="fas fa-paper-plane" style="margin-right:.5rem;"></i> Submit Message
+                            </button>
+                            <p style="margin-top:1rem;font-size:0.85rem;color:rgba(255,253,208,0.5);">* Required fields. You will receive a confirmation email within 24 hours.</p>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Reservation Form -->
+        <section class="reservation" id="reservation">
+            <div class="container">
+                <div class="section-title animate-on-scroll">
+                    <h2>Make a Reservation</h2>
+                    <p>Book your table for an unforgettable dining experience</p>
+                </div>
+
+                <!-- Reservation success -->
+                <div class="form-success-msg" id="reservationSuccess" style="max-width:700px;margin:0 auto;">
+                    <i class="fas fa-calendar-check"></i>
+                    <h3>Reservation Request Received!</h3>
+                    <p>We'll confirm your table booking by email and phone within 2 hours. We look forward to hosting you!</p>
+                    <button class="btn btn-outline" id="newReservationBtn" style="margin-top:1rem;">Make Another Reservation</button>
+                </div>
+
+                <form class="reservation-form" id="reservationForm">
+                    <div class="form-row">
+                        <div class="form-item">
+                            <label for="reserve-name">Full Name <span style="color:var(--accent-red);">*</span></label>
+                            <input type="text" id="reserve-name" class="form-input" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-item">
+                            <label for="reserve-email">Email Address <span style="color:var(--accent-red);">*</span></label>
+                            <input type="email" id="reserve-email" class="form-input" placeholder="example@gmail.com" required>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-item">
+                            <label for="reserve-phone">Phone Number <span style="color:var(--accent-red);">*</span></label>
+                            <input type="tel" id="reserve-phone" class="form-input" placeholder="+234 913 265 1618" required>
+                        </div>
+                        <div class="form-item">
+                            <label for="guests">Number of Guests <span style="color:var(--accent-red);">*</span></label>
+                            <select id="guests" class="form-input" required>
+                                <option value="">Select…</option>
+                                <option value="1">1 Person</option>
+                                <option value="2">2 People</option>
+                                <option value="3">3 People</option>
+                                <option value="4">4 People</option>
+                                <option value="5">5 People</option>
+                                <option value="6">6 People</option>
+                                <option value="7">7+ People (large group)</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-item">
+                            <label for="reserve-date">Date <span style="color:var(--accent-red);">*</span></label>
+                            <input type="date" id="reserve-date" class="form-input" required>
+                        </div>
+                        <div class="form-item">
+                            <label for="reserve-time">Time <span style="color:var(--accent-red);">*</span></label>
+                            <select id="reserve-time" class="form-input" required>
+                                <option value="">Select…</option>
+                                <option value="17:00">5:00 PM</option>
+                                <option value="17:30">5:30 PM</option>
+                                <option value="18:00">6:00 PM</option>
+                                <option value="18:30">6:30 PM</option>
+                                <option value="19:00">7:00 PM</option>
+                                <option value="19:30">7:30 PM</option>
+                                <option value="20:00">8:00 PM</option>
+                                <option value="20:30">8:30 PM</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-item" style="margin-bottom:1.5rem;">
+                        <label for="specialRequests">Special Requests</label>
+                        <textarea id="specialRequests" class="form-input" rows="4" placeholder="Any allergies, celebrations, or special requirements…" maxlength="300"></textarea>
+                        <div class="char-counter" id="reqCounter">0 / 300</div>
+                    </div>
+
+                    <button type="submit" class="btn" style="margin-top:0.5rem;width:100%;">
+                        <i class="fas fa-calendar-check" style="margin-right:.5rem;"></i> Reserve Your Table
+                    </button>
+                </form>
+            </div>
+        </section>
+
+        <!-- Map -->
+        <section class="map-content" id="location">
+            <div class="container" style="padding-bottom:4rem;">
+                <div class="section-title animate-on-scroll">
+                    <h2 style="padding-top:4rem;">Find Us</h2>
+                    <p>Located in the heart of Lagos' cultural district</p>
+                </div>
+                <div class="map-container animate-on-scroll">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3964.6226977112084!2d3.4331857!3d6.4441385!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x103bf4c8c7b7c8a1%3A0x4d2e5c5b5b5b5b5b!2sBourdillon%20Road%2C%20Ikoyi%2C%20Lagos!5e0!3m2!1sen!2sng!4v1629999999999!5m2!1sen!2sng" allowfullscreen="" loading="lazy" title="Come Again Restaurant Location"></iframe>
+                </div>
+                <div class="transportation">
+                    <div class="t-fare animate-on-scroll" data-delay="100">
+                        <h3><i class="fas fa-car" style="color:var(--primary-gold);margin-right:.5rem;"></i> By Car</h3>
+                        <p>Valet parking available. Our secure parking facility can accommodate all vehicles. Traditionally attired attendants will assist you.</p>
+                    </div>
+                    <div class="t-fare animate-on-scroll" data-delay="200">
+                        <h3><i class="fas fa-bus" style="color:var(--primary-gold);margin-right:.5rem;"></i> Public Transport</h3>
+                        <p>Located near major bus routes. The nearest BRT station is 5 minutes walk. Taxis and ride-sharing services are readily available.</p>
+                    </div>
+                    <div class="t-fare animate-on-scroll" data-delay="300">
+                        <h3><i class="fas fa-star" style="color:var(--primary-gold);margin-right:.5rem;"></i> Special Arrangement</h3>
+                        <p>For cultural groups, corporate events, or special celebrations, we can arrange traditional transportation upon request.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Accordion -->
+        <section class="faq-section">
+            <div class="container">
+                <div class="section-title animate-on-scroll">
+                    <h2>Frequently Asked Questions</h2>
+                    <p>Everything you need to know before your visit</p>
+                </div>
+
+                <div class="faq-list animate-on-scroll">
+
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false">
+                            What is the dress code?
+                            <i class="fas fa-chevron-down faq-chevron"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>We recommend smart casual attire. While we warmly welcome guests in traditional Nigerian attire, we request no beachwear, sportswear, or flip-flops in our dining areas.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false">
+                            Do you accommodate dietary restrictions?
+                            <i class="fas fa-chevron-down faq-chevron"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Absolutely. Our chefs can accommodate vegetarian, vegan, gluten-free, and various allergy requirements. Please inform us when making your reservation so we can prepare accordingly.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false">
+                            Is valet parking available?
+                            <i class="fas fa-chevron-down faq-chevron"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Yes, complimentary valet parking is available for all dining guests. Our traditionally attired attendants will assist you upon arrival at 24A Bourdillon Road.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false">
+                            Can I bring my own wine?
+                            <i class="fas fa-chevron-down faq-chevron"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>We have a corkage fee of ₦10,000 per bottle. However, our curated wine list features excellent pairings specifically selected for Nigerian cuisine — we highly recommend exploring it first.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false">
+                            Do you offer gift certificates?
+                            <i class="fas fa-chevron-down faq-chevron"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Yes! Come Again gift certificates are available in any denomination and make perfect gifts for food lovers. Contact us at info@comeagain.ng or call us to purchase.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false">
+                            What is your cancellation policy?
+                            <i class="fas fa-chevron-down faq-chevron"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>We request 24 hours notice for cancellations. For large groups or private events, 48 hours notice is required to avoid cancellation fees. You can cancel by phone or email.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false">
+                            Do you host private events or corporate dinners?
+                            <i class="fas fa-chevron-down faq-chevron"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Yes! Our private dining room accommodates up to 50 guests and is perfect for celebrations, corporate events, and cultural gatherings. Contact events@comeagain.ng for bespoke packages.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false">
+                            Is there a children's menu?
+                            <i class="fas fa-chevron-down faq-chevron"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>We welcome families warmly. While we don't have a dedicated children's menu, our kitchen is happy to prepare milder versions of many dishes to suit younger palates. Please let us know when booking.</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <h3>Come Again</h3>
+                    <p>Luxury Nigerian dining reimagined. Where traditional flavors meet contemporary elegance.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="TripAdvisor"><i class="fab fa-tripadvisor"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="menu.html">Menu</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="#reservation">Make a Reservation</a></li>
+                        <li><a href="#location">Visit Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Opening Hours</h3>
+                    <p><strong>Monday – Thursday:</strong> 5:00 PM – 10:00 PM</p>
+                    <p><strong>Friday – Saturday:</strong> 4:30 PM – 11:00 PM</p>
+                    <p><strong>Sunday:</strong> 4:00 PM – 9:00 PM</p>
+                    <p><strong>Brunch:</strong> Sat & Sun 11:00 AM – 3:00 PM</p>
+                </div>
+                <div class="footer-col">
+                    <h3>Newsletter</h3>
+                    <p>Subscribe for special events, new menu items, and exclusive offers.</p>
+                    <form class="newsletter-form" id="newsletterForm">
+                        <input type="email" placeholder="Your Email Address" required>
+                        <button type="submit" class="btn btn-secondary">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 Come Again Restaurant. All rights reserved. | Designed with <i class="fas fa-heart" style="color:var(--primary-gold);"></i> for Nigerian culinary excellence</p>
+            </div>
+        </div>
+    </footer>
+
+    <button id="scrollTopBtn" aria-label="Back to top"><i class="fas fa-chevron-up"></i></button>
+
+    <script>
+    /* ── Toast ── */
+    function showToast(msg, type='info') {
+        const c = document.getElementById('toast-container');
+        const icons = {info:'fa-bell', success:'fa-check-circle', error:'fa-times-circle'};
+        const t = document.createElement('div');
+        t.className = 'toast' + (type==='success' ? ' toast-success' : '');
+        t.innerHTML = `<i class="fas ${icons[type]||'fa-bell'} toast-icon"></i><span class="toast-msg">${msg}</span>`;
+        c.appendChild(t);
+        setTimeout(() => { t.classList.add('removing'); t.addEventListener('animationend', () => t.remove()); }, 4000);
+    }
+
+    /* ── Mobile Nav ── */
+    const mBtn = document.getElementById('mobileMenuBtn');
+    const mNav = document.getElementById('navLinks');
+    const mOvl = document.getElementById('navOverlay');
+    mBtn.addEventListener('click', () => {
+        const open = mNav.classList.toggle('active');
+        mOvl.classList.toggle('active', open);
+        mBtn.querySelector('i').className = open ? 'fas fa-times' : 'fas fa-bars';
+        document.body.style.overflow = open ? 'hidden' : '';
+    });
+    mOvl.addEventListener('click', () => { mNav.classList.remove('active'); mOvl.classList.remove('active'); mBtn.querySelector('i').className='fas fa-bars'; document.body.style.overflow=''; });
+    mNav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => { mNav.classList.remove('active'); mOvl.classList.remove('active'); mBtn.querySelector('i').className='fas fa-bars'; document.body.style.overflow=''; }));
+
+    /* ── Header scroll ── */
+    window.addEventListener('scroll', () => document.getElementById('header').classList.toggle('scrolled', scrollY>80), {passive:true});
+
+    /* ── Scroll to top ── */
+    const stb = document.getElementById('scrollTopBtn');
+    window.addEventListener('scroll', () => stb.classList.toggle('visible', scrollY>500), {passive:true});
+    stb.addEventListener('click', () => window.scrollTo({top:0,behavior:'smooth'}));
+
+    /* ── Scroll animations ── */
+    const scrollIO = new IntersectionObserver((entries, obs) => {
+        entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('animated'); obs.unobserve(e.target); }});
+    }, {threshold: 0.1});
+    document.querySelectorAll('.animate-on-scroll').forEach(el => scrollIO.observe(el));
+
+    /* ── Set minimum date for reservation (today) ── */
+    const dateInput = document.getElementById('reserve-date');
+    const today = new Date().toISOString().split('T')[0];
+    dateInput.setAttribute('min', today);
+
+    /* ── Char counters ── */
+    function setupCharCounter(inputId, counterId, max) {
+        const input = document.getElementById(inputId);
+        const counter = document.getElementById(counterId);
+        if (!input || !counter) return;
+        input.addEventListener('input', () => {
+            const len = input.value.length;
+            counter.textContent = `${len} / ${max}`;
+            counter.className = 'char-counter' + (len >= max ? ' at-limit' : len >= max * 0.8 ? ' near-limit' : '');
+        });
+    }
+    setupCharCounter('ct-message', 'msgCounter', 500);
+    setupCharCounter('specialRequests', 'reqCounter', 300);
+
+    /* ── Contact Form ── */
+    const contactForm    = document.getElementById('contactForm');
+    const contactSuccess = document.getElementById('contactSuccess');
+    document.getElementById('sendAnotherBtn').addEventListener('click', () => {
+        contactSuccess.classList.remove('show');
+        contactForm.style.display = 'block';
+        contactForm.reset();
+        document.getElementById('msgCounter').textContent = '0 / 500';
+    });
+    contactForm.addEventListener('submit', function(e) {
+        e.preventDefault();
+        this.style.display = 'none';
+        contactSuccess.classList.add('show');
+        showToast('Message sent! We\'ll be in touch soon.', 'success');
+    });
+
+    /* ── Reservation Form ── */
+    const reservationForm    = document.getElementById('reservationForm');
+    const reservationSuccess = document.getElementById('reservationSuccess');
+    document.getElementById('newReservationBtn').addEventListener('click', () => {
+        reservationSuccess.classList.remove('show');
+        reservationForm.style.display = 'block';
+        reservationForm.reset();
+        document.getElementById('reqCounter').textContent = '0 / 300';
+    });
+    reservationForm.addEventListener('submit', function(e) {
+        e.preventDefault();
+        const date = document.getElementById('reserve-date').value;
+        if (date < today) {
+            showToast('Please select a future date for your reservation.', 'error');
+            return;
+        }
+        const guestsVal = document.getElementById('guests').value;
+        if (parseInt(guestsVal) >= 7) {
+            showToast('For groups of 7+, our events team will contact you to confirm availability.', 'info');
+        }
+        this.style.display = 'none';
+        reservationSuccess.classList.add('show');
+        showToast('Reservation request received! We\'ll confirm shortly.', 'success');
+    });
+
+    /* ── FAQ Accordion ── */
+    document.querySelectorAll('.faq-question').forEach(btn => {
+        btn.addEventListener('click', () => {
+            const item = btn.closest('.faq-item');
+            const isOpen = item.classList.contains('open');
+            // Close all
+            document.querySelectorAll('.faq-item').forEach(i => {
+                i.classList.remove('open');
+                i.querySelector('.faq-question').setAttribute('aria-expanded', 'false');
+            });
+            // Open this one if it was closed
+            if (!isOpen) {
+                item.classList.add('open');
+                btn.setAttribute('aria-expanded', 'true');
+            }
+        });
+    });
+
+    /* ── Newsletter ── */
+    document.getElementById('newsletterForm').addEventListener('submit', function(e) {
+        e.preventDefault();
+        showToast("You're subscribed! Watch for exclusive offers.", 'success');
+        this.querySelector('input').value = '';
+    });
+    </script>
+</body>
+</html>

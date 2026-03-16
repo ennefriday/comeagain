@@ -1,0 +1,836 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu | Come Again Luxury Nigerian Dining</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <div id="toast-container"></div>
+
+    <header id="header">
+        <div class="container">
+            <nav>
+                <div class="logo-brand">
+                    <img src="https://res.cloudinary.com/dwrcqtkjc/image/upload/f_auto,q_auto,w_800/logo_efobbq.png" alt="Come Again logo" class="logo-icon">
+                    <div class="brand-name">Come<span>Again</span></div>
+                </div>
+                <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle navigation">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="menu.html" class="active">Menu</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="contact.html#reservation" class="btn">Reserve Table</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <div class="nav-overlay" id="navOverlay"></div>
+
+    <!-- Order Cart Panel -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <div class="cart-panel" id="cartPanel">
+        <div class="cart-panel-header">
+            <h3><i class="fas fa-utensils" style="margin-right:.5rem;font-size:1.1rem;"></i> Your Order</h3>
+            <button class="cart-close-btn" id="cartCloseBtn" aria-label="Close cart"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="cart-items-list" id="cartItemsList">
+            <div class="cart-empty" id="cartEmpty">
+                <i class="fas fa-bowl-food"></i>
+                <p>Your order is empty.<br>Add items from the menu.</p>
+            </div>
+        </div>
+        <div class="cart-footer" id="cartFooter" style="display:none;">
+            <div class="cart-total-row">
+                <span>Total</span>
+                <span class="cart-total-amount" id="cartTotal">₦0</span>
+            </div>
+            <a href="contact.html#reservation" class="cart-reserve-btn">
+                <i class="fas fa-calendar-check" style="margin-right:.5rem;"></i>Reserve & Discuss Order
+            </a>
+            <p class="cart-note-text">Your selected items will be noted when you make a reservation.</p>
+        </div>
+    </div>
+
+    <!-- Floating Cart Button -->
+    <button id="cartBtn" aria-label="View order">
+        <i class="fas fa-utensils"></i>
+        <span id="cartBtnText">My Order</span>
+        <span class="cart-badge" id="cartBadge">0</span>
+    </button>
+
+    <main class="pattern-overlay">
+        <!-- Menu Hero -->
+        <section class="menu-hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h1>Our Menu</h1>
+                    <p>Experience the rich flavors of Nigeria reimagined through contemporary culinary artistry. Each dish tells a story of tradition, innovation and luxury.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="menu">
+            <div class="container">
+                <!-- Search Bar -->
+                <div class="menu-search-wrapper animate-on-scroll">
+                    <i class="fas fa-search menu-search-icon"></i>
+                    <input type="text" id="menuSearch" class="menu-search-input" placeholder="Search dishes, e.g. &quot;jollof&quot;, &quot;suya&quot;...">
+                    <button class="search-clear-btn" id="searchClearBtn" aria-label="Clear search"><i class="fas fa-times"></i></button>
+                </div>
+
+                <!-- Sticky Category Nav -->
+                <div class="sticky-categories">
+                    <div class="container">
+                        <div class="menu-categories" id="menuCategories">
+                            <button class="category-btn active" data-section="starters">Starters</button>
+                            <button class="category-btn" data-section="mains">Main Courses</button>
+                            <button class="category-btn" data-section="sides">Side Dishes</button>
+                            <button class="category-btn" data-section="desserts">Desserts</button>
+                            <button class="category-btn" data-section="drinks">Drinks</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="no-results-msg" id="noResultsMsg">
+                    <i class="fas fa-search"></i>
+                    No dishes found matching your search.
+                </div>
+
+                <!-- ── STARTERS ── -->
+                <div class="menu-section" id="starters">
+                    <div class="menu-section-title"><h2>Starters</h2></div>
+                    <div class="menu-items">
+
+                        <div class="menu-item animate-on-scroll" data-delay="100">
+                            <div class="menu-item-img"><img src="https://res.cloudinary.com/dwrcqtkjc/image/upload/f_auto,q_auto,w_800/snail_xmrajg.png" alt="Peppered Snail" loading="lazy"></div>
+                            <div class="menu-item-content">
+                                <div class="menu-item-header"><h3 class="menu-item-title">Peppered Snail</h3><span class="menu-item-price">₦3,500</span></div>
+                                <p>Tender, succulent snails sautéed in a fiery blend of peppers, onions, and spices. Served with wooden picks. (8 pieces).</p>
+                                <button class="add-to-order-btn" data-name="Peppered Snail" data-price="3500"><i class="fas fa-plus"></i> Add to Order</button>
+                            </div>
+                        </div>
+
+                        <div class="menu-item animate-on-scroll" data-delay="200">
+                            <div class="menu-item-img"><img src="https://res.cloudinary.com/dwrcqtkjc/image/upload/f_auto,q_auto,w_800/suya_vhieni.png" alt="Suya Skewers" loading="lazy"></div>
+                            <div class="menu-item-content">
+                                <div class="menu-item-header"><h3 class="menu-item-title">Suya Skewers</h3><span class="menu-item-price">₦3,000</span></div>
+                                <p>Premium beef marinated in traditional suya spices, grilled over open flame, and served with fresh onion salad and our secret dipping sauce.</p>
+                                <button class="add-to-order-btn" data-name="Suya Skewers" data-price="3000"><i class="fas fa-plus"></i> Add to Order</button>
+                            </div>
+                        </div>
+
+                        <div class="menu-item animate-on-scroll" data-delay="300">
+                            <div class="menu-item-img"><img src="https://res.cloudinary.com/dwrcqtkjc/image/upload/f_auto,q_auto,w_800/gizdodo_lmh6j7.png" alt="Gizdodo" loading="lazy"></div>
+                            <div class="menu-item-content">
+                                <div class="menu-item-header"><h3 class="menu-item-title">Gizdodo</h3><span class="menu-item-price">₦4,500</span></div>
+                                <p>Sautéed chicken gizzards combined with ripe fried plantain in a sweet-spicy pepper glaze.</p>
+                                <button class="add-to-order-btn" data-name="Gizdodo" data-price="4500"><i class="fas fa-plus"></i> Add to Order</button>
+                            </div>
+                        </div>
+
+                        <div class="menu-item animate-on-scroll" data-delay="100">
+                            <div class="menu-item-img"><img src="https://res.cloudinary.com/dwrcqtkjc/image/upload/f_auto,q_auto,w_800/wings_lmzrsi.png" alt="Chicken wings" loading="lazy"></div>
+                            <div class="menu-item-content">
+                                <div class="menu-item-header"><h3 class="menu-item-title">Chicken Wings</h3><span class="menu-item-price">₦4,000</span></div>
+                                <p>Crispy, juicy wings with your choice of glaze: spicy pepper sauce, suya dry rub, or mild BBQ. (4 pieces).</p>
+                                <button class="add-to-order-btn" data-name="Chicken Wings" data-price="4000"><i class="fas fa-plus"></i> Add to Order</button>
+                            </div>
+                        </div>
+
+                        <div class="menu-item animate-on-scroll" data-delay="200">
+                            <div class="menu-item-img"><img src="https://res.cloudinary.com/dwrcqtkjc/image/upload/f_auto,q_auto,w_800/asun_vkzgde.png" alt="Asun" loading="lazy"></div>
+                            <div class="menu-item-content">
+                                <div class="menu-item-header"><h3 class="menu-item-title">Asun</h3><span class="menu-item-price">₦6,000</span></div>
+                                <p>Spicy, chopped, and roasted goat meat with a bold, smoky flavor, infused with chili peppers, onions, and aromatic spices.</p>
+                                <button class="add-to-order-btn" data-name="Asun" data-price="6000"><i class="fas fa-plus"></i> Add to Order</button>
+                            </div>
+                        </div>
+
+                        <div class="menu-item animate-on-scroll" data-delay="300">
+                            <div class="menu-item-img"><img src="https://res.cloudinary.com/dwrcqtkjc/image/upload/f_auto,q_auto,w_800/mosa_ylytrb.png" alt="Mosa" loading="lazy"></div>
+                            <div class="menu-item-content">
+                                <div class="menu-item-header"><h3 class="menu-item-title">Mosa</h3><span class="menu-item-price">₦2,000</span></div>
+                                <p>Golden-fried plantain cakes, lightly sweet and crispy on the outside, soft inside.</p>
+                                <button class="add-to-order-btn" data-name="Mosa" data-price="2000"><i class="fas fa-plus"></i> Add to Order</button>
+                            </div>
+                        </div>
+
+                        <div class="menu-item animate-on-scroll" data-delay="100">
+                            <div class="menu-item-img"><img src="https://res.cloudinary.com/dwrcqtkjc/image/upload/f_auto,q_auto,w_800/samosa_mw9pvm.png" alt="Samosa" loading="lazy"></div>
+                            <div class="menu-item-content">
+                                <div class="menu-item-header"><h3 class="menu-item-title">Samosa</h3><span class="menu-item-price">₦2,000</span></div>
+                                <p>Crisp, golden pastry triangles filled with a savory mix of spiced minced meat and vegetables. (3 pieces).</p>
+                                <button class="add-to-order-btn" data-name="Samosa" data-price="2000"><i class="fas fa-plus"></i> Add to Order</button>
+                            </div>
+                        </div>
+
+                        <div class="menu-item animate-on-scroll" data-delay="200">
+                            <div class="menu-item-img"><img src="https://res.cloudinary.com/dwrcqtkjc/image/upload/f_auto,q_auto,w_800/spring-roll_qfbf3p.png" alt="Spring roll" loading="lazy"></div>
+                            <div class="menu-item-content">
+                                <div class="menu-item-header"><h3 class="menu-item-title">Spring Roll</h3><span class="menu-item-price">₦2,500</span></div>
+                                <p>Delicate, crispy rolls filled with a savory vegetable and meat filling. Perfectly crunchy. (4 pieces).</p>
+                                <button class="add-to-order-btn" data-name="Spring Roll" data-price="2500"><i class="fas fa-plus"></i> Add to Order</button>
+                            </div>
+                        </div>
+
+                        <div class="menu-item animate-on-scroll" data-delay="300">
+                            <div class="menu-item-img"><img src="https://res.cloudinary.com/dwrcqtkjc/image/upload/f_auto,q_auto,w_800/puff_bylgl6.png" alt="Puff-Puff" loading="lazy"></div>
+                            <div class="menu-item-content">
+                                <div class="menu-item-header"><h3 class="menu-item-title">Puff-Puff</h3><span class="menu-item-price">₦1,500</span></div>
+                                <p>Light, fluffy, deep-fried dough balls, slightly sweet and perfect for snacking. Dusted with powdered sugar. (6 pieces).</p>
+                                <button class="add-to-order-btn" data-name="Puff-Puff" data-price="1500"><i class="fas fa-plus"></i> Add to Order</button>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- ── MAIN COURSES ── -->
+                <div class="menu-section" id="mains">
+                    <div class="menu-section-title"><h2>Main Courses</h2></div>
+                    <div class="menu-items">
+
+                        <div class="menu-item animate-on-scroll" data-delay="100">
+                            <div class="menu-item-img"><img src="https://res.cloudinary.com/dwrcqtkjc/image/upload/f_auto,q_auto,w_800/j0ll0f_heva7m.png" alt="Jollof Rice" loading="lazy"></div>
+                            <div class="menu-item-content">
+                                <div class="menu-item-header"><h3 class="menu-item-title">Smoky Jollof Rice</h3><span class="menu-item-price">₦8,500</span></div>
+                                <p>Long-grain rice cooked in rich tomato pepper sauce with a signature smoky finish. Served with a side of grilled turkey or chicken.</p>
+                                <button class="add-to-order-btn" data-name="Smoky Jollof Rice" data-price="8500"><i class="fas fa-plus"></i> Add to Order</button>
+                            </div>
+                        </div>
+
+                        <div class="menu-item animate-on-scroll" data-delay="200">
+                            <div class="menu-item-img"><img src="https://res.cloudinary.com/dwrcqtkjc/image/upload/f_auto,q_auto,w_800/coconut_g6g12f.png" alt="Coconut Rice" loading="lazy"></div>
+                            <div class="menu-item-content">
+                                <div class="menu-item-header"><h3 class="menu-item-title">Coconut Rice</h3><span class="menu-item-price">₦8,000</span></div>
+                                <p>Aromatic rice cooked in rich, creamy coconut milk with hints of ginger and chili.</p>
+                                <button class="add-to-order-btn" data-name="Coconut Rice" data-price="8000"><i class="fas fa-plus"></i> Add to Order</button>
+                            </div>
+                        </div>
+
+                        <div class="menu-item animate-on-scroll" data-delay="300">
+                            <div class="menu-item-img"><img src="https://res.cloudinary.com/dwrcqtkjc/image/upload/f_auto,q_auto,w_800/fried-rice_n0may7.png" alt="Fried Rice" loading="lazy"></div>
+                            <div class="menu-item-content">
+                                <div class="menu-item-header"><h3 class="menu-item-title">Fried Rice</h3><span class="menu-item-price">₦9,000</span></div>
+                                <p>Colorful, flavorful rice stir-fried with vegetables, liver, and shrimp in a savory sauce. A classic celebration dish.</p>
+                                <button class="add-to-order-btn" data-name="Fried Rice" data-price="9000"><i class="fas fa-plus"></i> Add to Order</button>
+                            </div>
+                        </div>
+
+                        <div class="menu-item animate-on-scroll" data-delay="100">
+                            <div class="menu-item-img"><img src="https://res.cloudinary.com/dwrcqtkjc/image/upload/f_auto,q_auto,w_800/rice-and-stew_kzjzav.png" alt="Rice and Stew" loading="lazy"></div>
+                            <div class="menu-item-content">
+                                <div class="menu-item-header"><h3 class="menu-item-title">Rice and Stew</h3><span class="menu-item-price">₦7,500</span></div>
+                                <p>White rice with our signature slow-cooked tomato and pepper stew, brimming with choice beef, tripe, or fish.</p>
+                                <button class="add-to-order-btn" data-name="Rice and Stew" data-price="7500"><i class="fas fa-plus"></i> Add to Order</button>
+                            </div>
+                        </div>
+
+                        <div class="menu-item animate-on-scroll" data-delay="200">
+                            <div class="menu-item-img"><img src="https://res.cloudinary.com/dwrcqtkjc/image/upload/f_auto,q_auto,w_800/egusi_ah8xvp.png" alt="Egusi Soup" loading="lazy"></div>
+                            <div class="menu-item-content">
+                                <div class="menu-item-header"><h3 class="menu-item-title">Egusi Soup</h3><span class="menu-item-price">₦6,000</span></div>
+                                <p>Thick melon seed soup cooked with palm oil, vegetables, and assorted proteins.</p>
+                                <button class="add-to-order-btn" data-name="Egusi Soup" data-price="6000"><i class="fas fa-plus"></i> Add to Order</button>
+                            </div>
+                        </div>
+
+                        <div class="menu-item animate-on-scroll" data-delay="300">
+                            <div class="menu-item-img"><img src="https://res.cloudinary.com/dwrcqtkjc/image/upload/f_auto,q_auto,w_800/ogbono_dqj7pp.png" alt="Ogbono Soup" loading="lazy"></div>
+                            <div class="menu-item-content">
+                                <div class="menu-item-header"><h3 class="menu-item-title">Ogbono Soup</h3><span class="menu-item-price">₦6,000</span></div>
+                                <p>Traditional draw soup made from ground ogbono seeds, rich and deeply flavorful.</p>
+                                <button class="add-to-order-btn" data-name="Ogbono Soup" data-price="6000"><i class="fas fa-plus"></i> Add to Order</button>
+                            </div>
+                        </div>
+
+                        <div class="menu-item animate-on-scroll" data-delay="100">
+                            <div class="menu-item-img"><img src="https://res.cloudinary.com/dwrcqtkjc/image/upload/f_auto,q_auto,w_800/vegetable_xfokdg.png" alt="Vegetable Soup" loading="lazy"></div>
+                            <div class="menu-item-content">
+                                <div class="menu-item-header"><h3 class="menu-item-title">Vegetable Soup</h3><span class="menu-item-price">₦6,000</span></div>
+                                <p>Fresh green vegetables cooked in a seasoned palm oil base with assorted meats.</p>
+                                <button class="add-to-order-btn" data-name="Vegetable Soup" data-price="6000"><i class="fas fa-plus"></i> Add to Order</button>
+                            </div>
+                        </div>
+
+                        <div class="menu-item animate-on-scroll" data-delay="200">
+                            <div class="menu-item-img"><img src="https://res.cloudinary.com/dwrcqtkjc/image/upload/f_auto,q_auto,w_800/banga_gxdw9s.png" alt="Banga Soup" loading="lazy"></div>
+                            <div class="menu-item-content">
+                                <div class="menu-item-header"><h3 class="menu-item-title">Banga Soup</h3><span class="menu-item-price">₦7,500</span></div>
+                                <p>Palm nut soup slow-cooked with local spices, rich and aromatic.</p>
+                                <button class="add-to-order-btn" data-name="Banga Soup" data-price="7500"><i class="fas fa-plus"></i> Add to Order</button>
+                            </div>
+                        </div>
+
+                        <div class="menu-item animate-on-scroll" data-delay="300">
+                            <div class="menu-item-img"><img src="https://res.cloudinary.com/dwrcqtkjc/image/upload/f_auto,q_auto,w_800/afang_i2m63w.png" alt="Afang Soup" loading="lazy"></div>
+                            <div class="menu-item-content">
+                                <div class="menu-item-header"><h3 class="menu-item-title">Afang Soup</h3><span class="menu-item-price">₦8,000</span></div>
+                                <p>Hearty soup made with shredded afang and waterleaf, simmered with meats and seafood.</p>
+                                <button class="add-to-order-btn" data-name="Afang Soup" data-price="8000"><i class="fas fa-plus"></i> Add to Order</button>
+                            </div>
+                        </div>
+
+                        <div class="menu-item animate-on-scroll" data-delay="100">
+                            <div class="menu-item-img"><img src="https://res.cloudinary.com/dwrcqtkjc/image/upload/f_auto,q_auto,w_800/asaro_a8eipd.png" alt="Yam porridge" loading="lazy"></div>
+                            <div class="menu-item-content">
+                                <div class="menu-item-header"><h3 class="menu-item-title">Asaro</h3><span class="menu-item-price">₦6,500</span></div>
+                                <p>Comfort in a bowl! Creamy yam porridge cooked in a pepper and tomato sauce with fish and aromatic herbs.</p>
+                                <button class="add-to-order-btn" data-name="Asaro" data-price="6500"><i class="fas fa-plus"></i> Add to Order</button>
+                            </div>
+                        </div>
+
+                        <div class="menu-item animate-on-scroll" data-delay="200">
+                            <div class="menu-item-img"><img src="https://res.cloudinary.com/dwrcqtkjc/image/upload/f_auto,q_auto,w_800/ewedu_nirdjq.png" alt="Ewedu" loading="lazy"></div>
+                            <div class="menu-item-content">
+                                <div class="menu-item-header"><h3 class="menu-item-title">Ewedu</h3><span class="menu-item-price">₦5,000</span></div>
+                                <p>A smooth, slightly slippery soup made from jute leaves, served as the perfect accompaniment to stews and Amala.</p>
+                                <button class="add-to-order-btn" data-name="Ewedu" data-price="5000"><i class="fas fa-plus"></i> Add to Order</button>
+                            </div>
+                        </div>
+
+                        <div class="menu-item animate-on-scroll" data-delay="300">
+                            <div class="menu-item-img"><img src="https://res.cloudinary.com/dwrcqtkjc/image/upload/f_auto,q_auto,w_800/ewa_jvqknn.png" alt="Ewa Agoyin" loading="lazy"></div>
+                            <div class="menu-item-content">
+                                <div class="menu-item-header"><h3 class="menu-item-title">Ewa Agoyin</h3><span class="menu-item-price">₦3,000</span></div>
+                                <p>Soft-cooked beans mashed and served with spicy caramelized pepper sauce.</p>
+                                <button class="add-to-order-btn" data-name="Ewa Agoyin" data-price="3000"><i class="fas fa-plus"></i> Add to Order</button>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- ── SIDES ── -->
+                <div class="menu-section" id="sides">
+                    <div class="menu-section-title"><h2>Side Dishes</h2></div>
+                    <div class="menu-items">
+
+                        <div class="menu-item animate-on-scroll" data-delay="100">
+                            <div class="menu-item-img"><img src="https://res.cloudinary.com/dwrcqtkjc/image/upload/f_auto,q_auto,w_800/dodo_e6ekhv.png" alt="Dodo" loading="lazy"></div>
+                            <div class="menu-item-content">
+                                <div class="menu-item-header"><h3 class="menu-item-title">Dodo</h3><span class="menu-item-price">₦1,000</span></div>
+                                <p>Sweet, ripe plantains fried to a golden caramelized perfection.</p>
+                                <button class="add-to-order-btn" data-name="Dodo" data-price="1000"><i class="fas fa-plus"></i> Add to Order</button>
+                            </div>
+                        </div>
+
+                        <div class="menu-item animate-on-scroll" data-delay="200">
+                            <div class="menu-item-img"><img src="https://res.cloudinary.com/dwrcqtkjc/image/upload/f_auto,q_auto,w_800/pounded-yam_fgbvuu.png" alt="Pounded yam" loading="lazy"></div>
+                            <div class="menu-item-content">
+                                <div class="menu-item-header"><h3 class="menu-item-title">Pounded Yam</h3><span class="menu-item-price">₦700</span></div>
+                                <p>Smooth, stretchy, and dough-like, made from yam. The perfect neutral base for our hearty soups.</p>
+                                <button class="add-to-order-btn" data-name="Pounded Yam" data-price="700"><i class="fas fa-plus"></i> Add to Order</button>
+                            </div>
+                        </div>
+
+                        <div class="menu-item animate-on-scroll" data-delay="300">
+                            <div class="menu-item-img"><img src="https://res.cloudinary.com/dwrcqtkjc/image/upload/f_auto,q_auto,w_800/eba_sxc5hl.png" alt="Hot Eba" loading="lazy"></div>
+                            <div class="menu-item-content">
+                                <div class="menu-item-header"><h3 class="menu-item-title">Eba</h3><span class="menu-item-price">₦500</span></div>
+                                <p>A smooth, firm swallow made from garri (cassava flakes). Served warm to accompany any soup.</p>
+                                <button class="add-to-order-btn" data-name="Eba" data-price="500"><i class="fas fa-plus"></i> Add to Order</button>
+                            </div>
+                        </div>
+
+                        <div class="menu-item animate-on-scroll" data-delay="100">
+                            <div class="menu-item-img"><img src="https://res.cloudinary.com/dwrcqtkjc/image/upload/f_auto,q_auto,w_800/amala_p8hd8w.png" alt="Amala" loading="lazy"></div>
+                            <div class="menu-item-content">
+                                <div class="menu-item-header"><h3 class="menu-item-title">Amala</h3><span class="menu-item-price">₦800</span></div>
+                                <p>A smooth, dark-brown swallow made from yam flour, with a distinct earthy flavor. Pairs excellently with Ewedu.</p>
+                                <button class="add-to-order-btn" data-name="Amala" data-price="800"><i class="fas fa-plus"></i> Add to Order</button>
+                            </div>
+                        </div>
+
+                        <div class="menu-item animate-on-scroll" data-delay="200">
+                            <div class="menu-item-img"><img src="https://res.cloudinary.com/dwrcqtkjc/image/upload/f_auto,q_auto,w_800/fufu_rdugus.png" alt="Fufu" loading="lazy"></div>
+                            <div class="menu-item-content">
+                                <div class="menu-item-header"><h3 class="menu-item-title">Fufu</h3><span class="menu-item-price">₦500</span></div>
+                                <p>A soft, slightly sour swallow made from cassava. Light and perfect for soaking up soup flavors.</p>
+                                <button class="add-to-order-btn" data-name="Fufu" data-price="500"><i class="fas fa-plus"></i> Add to Order</button>
+                            </div>
+                        </div>
+
+                        <div class="menu-item animate-on-scroll" data-delay="300">
+                            <div class="menu-item-img"><img src="https://res.cloudinary.com/dwrcqtkjc/image/upload/f_auto,q_auto,w_800/moi_rfgwig.png" alt="Moi Moi" loading="lazy"></div>
+                            <div class="menu-item-content">
+                                <div class="menu-item-header"><h3 class="menu-item-title">Moi Moi</h3><span class="menu-item-price">₦800</span></div>
+                                <p>Steamed bean pudding made with peppers, onions, and spices.</p>
+                                <button class="add-to-order-btn" data-name="Moi Moi" data-price="800"><i class="fas fa-plus"></i> Add to Order</button>
+                            </div>
+                        </div>
+
+                        <div class="menu-item animate-on-scroll" data-delay="100">
+                            <div class="menu-item-img"><img src="https://res.cloudinary.com/dwrcqtkjc/image/upload/f_auto,q_auto,w_800/coleslaw_gjxu5a.png" alt="Coleslaw" loading="lazy"></div>
+                            <div class="menu-item-content">
+                                <div class="menu-item-header"><h3 class="menu-item-title">Coleslaw</h3><span class="menu-item-price">₦800</span></div>
+                                <p>Freshly shredded cabbage and carrots in creamy dressing.</p>
+                                <button class="add-to-order-btn" data-name="Coleslaw" data-price="800"><i class="fas fa-plus"></i> Add to Order</button>
+                            </div>
+                        </div>
+
+                        <div class="menu-item animate-on-scroll" data-delay="200">
+                            <div class="menu-item-img"><img src="https://res.cloudinary.com/dwrcqtkjc/image/upload/f_auto,q_auto,w_800/peper-sauce_owddq1.png" alt="Pepper Sauce" loading="lazy"></div>
+                            <div class="menu-item-content">
+                                <div class="menu-item-header"><h3 class="menu-item-title">Pepper Sauce</h3><span class="menu-item-price">₦500</span></div>
+                                <p>A fiery, flavorful blend of tomatoes, peppers, and onions, simmered to perfection.</p>
+                                <button class="add-to-order-btn" data-name="Pepper Sauce" data-price="500"><i class="fas fa-plus"></i> Add to Order</button>
+                            </div>
+                        </div>
+
+                        <div class="menu-item animate-on-scroll" data-delay="300">
+                            <div class="menu-item-img"><img src="https://res.cloudinary.com/dwrcqtkjc/image/upload/f_auto,q_auto,w_800/turkey_mveasx.png" alt="Grilled turkey" loading="lazy"></div>
+                            <div class="menu-item-content">
+                                <div class="menu-item-header"><h3 class="menu-item-title">Grilled Turkey/Chicken</h3><span class="menu-item-price">₦12,500</span></div>
+                                <p>Succulent, marinated turkey or chicken pieces, grilled to juicy perfection with a smoky char.</p>
+                                <button class="add-to-order-btn" data-name="Grilled Turkey/Chicken" data-price="12500"><i class="fas fa-plus"></i> Add to Order</button>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- ── DESSERTS ── -->
+                <div class="menu-section" id="desserts">
+                    <div class="menu-section-title"><h2>Desserts</h2></div>
+                    <div class="menu-items">
+
+                        <div class="menu-item animate-on-scroll" data-delay="100">
+                            <div class="menu-item-img"><img src="https://res.cloudinary.com/dwrcqtkjc/image/upload/f_auto,q_auto,w_800/fruits_hhcozf.png" alt="Fruit salad" loading="lazy"></div>
+                            <div class="menu-item-content">
+                                <div class="menu-item-header"><h3 class="menu-item-title">Fruit Salad</h3><span class="menu-item-price">₦3,000</span></div>
+                                <p>A refreshing mix of freshly cut seasonal fruits.</p>
+                                <button class="add-to-order-btn" data-name="Fruit Salad" data-price="3000"><i class="fas fa-plus"></i> Add to Order</button>
+                            </div>
+                        </div>
+
+                        <div class="menu-item animate-on-scroll" data-delay="200">
+                            <div class="menu-item-img"><img src="https://res.cloudinary.com/dwrcqtkjc/image/upload/f_auto,q_auto,w_800/coconut-candy_hjviei.png" alt="Coconut candy" loading="lazy"></div>
+                            <div class="menu-item-content">
+                                <div class="menu-item-header"><h3 class="menu-item-title">Coconut Candy</h3><span class="menu-item-price">₦1,000</span></div>
+                                <p>Chewy, sweet, and nutty coconut bars made with caramelized sugar.</p>
+                                <button class="add-to-order-btn" data-name="Coconut Candy" data-price="1000"><i class="fas fa-plus"></i> Add to Order</button>
+                            </div>
+                        </div>
+
+                        <div class="menu-item animate-on-scroll" data-delay="300">
+                            <div class="menu-item-img"><img src="https://res.cloudinary.com/dwrcqtkjc/image/upload/f_auto,q_auto,w_800/pancake_vxbcsl.png" alt="Plantain Cake" loading="lazy"></div>
+                            <div class="menu-item-content">
+                                <div class="menu-item-header"><h3 class="menu-item-title">Plantain Cake</h3><span class="menu-item-price">₦1,500</span></div>
+                                <p>A moist, sweet, and dense cake made with ripe plantains, offering a unique tropical twist.</p>
+                                <button class="add-to-order-btn" data-name="Plantain Cake" data-price="1500"><i class="fas fa-plus"></i> Add to Order</button>
+                            </div>
+                        </div>
+
+                        <div class="menu-item animate-on-scroll" data-delay="100">
+                            <div class="menu-item-img"><img src="https://res.cloudinary.com/dwrcqtkjc/image/upload/f_auto,q_auto,w_800/ice-cream_avlrqc.png" alt="Ice cream" loading="lazy"></div>
+                            <div class="menu-item-content">
+                                <div class="menu-item-header"><h3 class="menu-item-title">Vanilla Ice-Cream</h3><span class="menu-item-price">₦2,500</span></div>
+                                <p>Creamy, premium vanilla ice cream drizzled generously with rich, homemade caramel sauce.</p>
+                                <button class="add-to-order-btn" data-name="Vanilla Ice-Cream" data-price="2500"><i class="fas fa-plus"></i> Add to Order</button>
+                            </div>
+                        </div>
+
+                        <div class="menu-item animate-on-scroll" data-delay="200">
+                            <div class="menu-item-img"><img src="https://res.cloudinary.com/dwrcqtkjc/image/upload/f_auto,q_auto,w_800/yogourt_wmip18.png" alt="Yogurt" loading="lazy"></div>
+                            <div class="menu-item-content">
+                                <div class="menu-item-header"><h3 class="menu-item-title">Yogurt Parfait</h3><span class="menu-item-price">₦2,500</span></div>
+                                <p>Layers of creamy yogurt, homemade granola, and fresh berries. A light and healthy option.</p>
+                                <button class="add-to-order-btn" data-name="Yogurt Parfait" data-price="2500"><i class="fas fa-plus"></i> Add to Order</button>
+                            </div>
+                        </div>
+
+                        <div class="menu-item animate-on-scroll" data-delay="300">
+                            <div class="menu-item-img"><img src="https://res.cloudinary.com/dwrcqtkjc/image/upload/f_auto,q_auto,w_800/pancake_vxbcsl.png" alt="Pancake" loading="lazy"></div>
+                            <div class="menu-item-content">
+                                <div class="menu-item-header"><h3 class="menu-item-title">Pancakes</h3><span class="menu-item-price">₦4,000</span></div>
+                                <p>Fluffy, golden-brown pancakes served with maple syrup and a dollop of butter. (3 pieces).</p>
+                                <button class="add-to-order-btn" data-name="Pancakes" data-price="4000"><i class="fas fa-plus"></i> Add to Order</button>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- ── DRINKS ── -->
+                <div class="menu-section" id="drinks">
+                    <div class="menu-section-title"><h2>Drinks</h2></div>
+                    <div class="menu-items">
+
+                        <div class="menu-item animate-on-scroll" data-delay="100">
+                            <div class="menu-item-img"><img src="https://res.cloudinary.com/dwrcqtkjc/image/upload/f_auto,q_auto,w_800/zobo_d5kugk.png" alt="Zobo drink" loading="lazy"></div>
+                            <div class="menu-item-content">
+                                <div class="menu-item-header"><h3 class="menu-item-title">Zobo</h3><span class="menu-item-price">₦1,500</span></div>
+                                <p>A vibrant, refreshing hibiscus tea drink infused with ginger, pineapple, and a hint of cloves. Served chilled.</p>
+                                <button class="add-to-order-btn" data-name="Zobo" data-price="1500"><i class="fas fa-plus"></i> Add to Order</button>
+                            </div>
+                        </div>
+
+                        <div class="menu-item animate-on-scroll" data-delay="200">
+                            <div class="menu-item-img"><img src="https://res.cloudinary.com/dwrcqtkjc/image/upload/f_auto,q_auto,w_800/chapman_sg9woj.png" alt="Chapman drink" loading="lazy"></div>
+                            <div class="menu-item-content">
+                                <div class="menu-item-header"><h3 class="menu-item-title">Chapman</h3><span class="menu-item-price">₦1,500</span></div>
+                                <p>Classic Nigerian cocktail made with mixed sodas, bitters, and fruit slices.</p>
+                                <button class="add-to-order-btn" data-name="Chapman" data-price="1500"><i class="fas fa-plus"></i> Add to Order</button>
+                            </div>
+                        </div>
+
+                        <div class="menu-item animate-on-scroll" data-delay="300">
+                            <div class="menu-item-img"><img src="https://res.cloudinary.com/dwrcqtkjc/image/upload/f_auto,q_auto,w_800/juice_cygjhv.png" alt="Fruit juice" loading="lazy"></div>
+                            <div class="menu-item-content">
+                                <div class="menu-item-header"><h3 class="menu-item-title">Fresh Fruit Juice</h3><span class="menu-item-price">₦2,000</span></div>
+                                <p>Cold-pressed and 100% natural. Choose from pineapple, mango, or orange.</p>
+                                <button class="add-to-order-btn" data-name="Fresh Fruit Juice" data-price="2000"><i class="fas fa-plus"></i> Add to Order</button>
+                            </div>
+                        </div>
+
+                        <div class="menu-item animate-on-scroll" data-delay="100">
+                            <div class="menu-item-img"><img src="https://res.cloudinary.com/dwrcqtkjc/image/upload/f_auto,q_auto,w_800/kunu_fdqiyc.png" alt="Kunu drink" loading="lazy"></div>
+                            <div class="menu-item-content">
+                                <div class="menu-item-header"><h3 class="menu-item-title">Kunu</h3><span class="menu-item-price">₦1,200</span></div>
+                                <p>A traditional, nutritious, and lightly sweet drink made from grains like millet or sorghum.</p>
+                                <button class="add-to-order-btn" data-name="Kunu" data-price="1200"><i class="fas fa-plus"></i> Add to Order</button>
+                            </div>
+                        </div>
+
+                        <div class="menu-item animate-on-scroll" data-delay="200">
+                            <div class="menu-item-img"><img src="https://res.cloudinary.com/dwrcqtkjc/image/upload/f_auto,q_auto,w_800/aya_beiusl.png" alt="Tiger nut milk" loading="lazy"></div>
+                            <div class="menu-item-content">
+                                <div class="menu-item-header"><h3 class="menu-item-title">Aya</h3><span class="menu-item-price">₦1,800</span></div>
+                                <p>A creamy, nutty, and naturally sweet drink made from tiger nuts. Rich in nutrients.</p>
+                                <button class="add-to-order-btn" data-name="Aya" data-price="1800"><i class="fas fa-plus"></i> Add to Order</button>
+                            </div>
+                        </div>
+
+                        <div class="menu-item animate-on-scroll" data-delay="300">
+                            <div class="menu-item-img"><img src="https://res.cloudinary.com/dwrcqtkjc/image/upload/f_auto,q_auto,w_800/malt_eiwhdd.png" alt="Malt drink" loading="lazy"></div>
+                            <div class="menu-item-content">
+                                <div class="menu-item-header"><h3 class="menu-item-title">Malt</h3><span class="menu-item-price">₦1,500</span></div>
+                                <p>Non-alcoholic malt beverage served cold.</p>
+                                <button class="add-to-order-btn" data-name="Malt" data-price="1500"><i class="fas fa-plus"></i> Add to Order</button>
+                            </div>
+                        </div>
+
+                        <div class="menu-item animate-on-scroll" data-delay="100">
+                            <div class="menu-item-img"><img src="https://res.cloudinary.com/dwrcqtkjc/image/upload/f_auto,q_auto,w_800/wine_ur2dkw.png" alt="Wine" loading="lazy"></div>
+                            <div class="menu-item-content">
+                                <div class="menu-item-header"><h3 class="menu-item-title">Wines</h3><span class="menu-item-price">₦6,000</span></div>
+                                <p>A selection of red, white, or rosé wines by the glass or bottle.</p>
+                                <button class="add-to-order-btn" data-name="Wines" data-price="6000"><i class="fas fa-plus"></i> Add to Order</button>
+                            </div>
+                        </div>
+
+                        <div class="menu-item animate-on-scroll" data-delay="200">
+                            <div class="menu-item-img"><img src="https://res.cloudinary.com/dwrcqtkjc/image/upload/f_auto,q_auto,w_800/cocktail_b0knvl.png" alt="Cocktail" loading="lazy"></div>
+                            <div class="menu-item-content">
+                                <div class="menu-item-header"><h3 class="menu-item-title">Cocktail</h3><span class="menu-item-price">₦4,000</span></div>
+                                <p>Expertly mixed classic and signature cocktails. Ask your server for today's specials.</p>
+                                <button class="add-to-order-btn" data-name="Cocktail" data-price="4000"><i class="fas fa-plus"></i> Add to Order</button>
+                            </div>
+                        </div>
+
+                        <div class="menu-item animate-on-scroll" data-delay="300">
+                            <div class="menu-item-img"><img src="https://res.cloudinary.com/dwrcqtkjc/image/upload/f_auto,q_auto,w_800/beers_e6xwww.png" alt="Beer" loading="lazy"></div>
+                            <div class="menu-item-content">
+                                <div class="menu-item-header"><h3 class="menu-item-title">Beers</h3><span class="menu-item-price">₦5,500</span></div>
+                                <p>Local and international lagers, served ice-cold.</p>
+                                <button class="add-to-order-btn" data-name="Beers" data-price="5500"><i class="fas fa-plus"></i> Add to Order</button>
+                            </div>
+                        </div>
+
+                        <div class="menu-item animate-on-scroll" data-delay="100">
+                            <div class="menu-item-img"><img src="https://res.cloudinary.com/dwrcqtkjc/image/upload/f_auto,q_auto,w_800/coffee_rsy3pd.png" alt="Coffee" loading="lazy"></div>
+                            <div class="menu-item-content">
+                                <div class="menu-item-header"><h3 class="menu-item-title">Coffee</h3><span class="menu-item-price">₦1,500</span></div>
+                                <p>Freshly brewed coffee, available black, with milk, or as an espresso.</p>
+                                <button class="add-to-order-btn" data-name="Coffee" data-price="1500"><i class="fas fa-plus"></i> Add to Order</button>
+                            </div>
+                        </div>
+
+                        <div class="menu-item animate-on-scroll" data-delay="200">
+                            <div class="menu-item-img"><img src="https://res.cloudinary.com/dwrcqtkjc/image/upload/f_auto,q_auto,w_800/water_qbhtqb.png" alt="Bottle Water" loading="lazy"></div>
+                            <div class="menu-item-content">
+                                <div class="menu-item-header"><h3 class="menu-item-title">Bottled Water</h3><span class="menu-item-price">₦1,000</span></div>
+                                <p>Purified 500ml bottled drinking water.</p>
+                                <button class="add-to-order-btn" data-name="Bottled Water" data-price="1000"><i class="fas fa-plus"></i> Add to Order</button>
+                            </div>
+                        </div>
+
+                        <div class="menu-item animate-on-scroll" data-delay="300">
+                            <div class="menu-item-img"><img src="https://res.cloudinary.com/dwrcqtkjc/image/upload/f_auto,q_auto,w_800/soda_iph3as.png" alt="Soda" loading="lazy"></div>
+                            <div class="menu-item-content">
+                                <div class="menu-item-header"><h3 class="menu-item-title">Soda</h3><span class="menu-item-price">₦1,000</span></div>
+                                <p>Assorted chilled soft drinks.</p>
+                                <button class="add-to-order-btn" data-name="Soda" data-price="1000"><i class="fas fa-plus"></i> Add to Order</button>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="menu-cta">
+                    <p>All dishes are prepared with the finest ingredients. Please inform your server of any dietary restrictions or allergies.</p>
+                    <a href="contact.html#reservation" class="btn">Book Your Table</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <h3>Come Again</h3>
+                    <p>Luxury Nigerian dining reimagined. Where traditional flavors meet contemporary elegance.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="TripAdvisor"><i class="fab fa-tripadvisor"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="menu.html">Menu</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="contact.html#reservation">Make a Reservation</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Opening Hours</h3>
+                    <p><strong>Monday – Thursday:</strong> 5:00 PM – 10:00 PM</p>
+                    <p><strong>Friday – Saturday:</strong> 4:30 PM – 11:00 PM</p>
+                    <p><strong>Sunday:</strong> 4:00 PM – 9:00 PM</p>
+                    <p><strong>Brunch:</strong> Sat & Sun 11:00 AM – 3:00 PM</p>
+                </div>
+                <div class="footer-col">
+                    <h3>Newsletter</h3>
+                    <p>Subscribe for special events, new menu items, and exclusive offers.</p>
+                    <form class="newsletter-form" id="newsletterForm">
+                        <input type="email" placeholder="Your Email Address" required>
+                        <button type="submit" class="btn btn-secondary">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 Come Again Restaurant. All rights reserved. | Designed with <i class="fas fa-heart" style="color:var(--primary-gold);"></i> for Nigerian culinary excellence</p>
+            </div>
+        </div>
+    </footer>
+
+    <button id="scrollTopBtn" aria-label="Back to top"><i class="fas fa-chevron-up"></i></button>
+
+    <script>
+    /* ── Toast ── */
+    function showToast(msg, type='info') {
+        const c = document.getElementById('toast-container');
+        const icons = {info:'fa-bell', success:'fa-check-circle', error:'fa-times-circle'};
+        const t = document.createElement('div');
+        t.className = 'toast' + (type==='success' ? ' toast-success' : '');
+        t.innerHTML = `<i class="fas ${icons[type]||'fa-bell'} toast-icon"></i><span class="toast-msg">${msg}</span>`;
+        c.appendChild(t);
+        setTimeout(() => { t.classList.add('removing'); t.addEventListener('animationend', () => t.remove()); }, 3500);
+    }
+
+    /* ── Mobile Nav ── */
+    const mBtn = document.getElementById('mobileMenuBtn');
+    const mNav = document.getElementById('navLinks');
+    const mOvl = document.getElementById('navOverlay');
+    const openMobileNav  = () => { mNav.classList.add('active'); mOvl.classList.add('active'); mBtn.querySelector('i').className='fas fa-times'; document.body.style.overflow='hidden'; };
+    const closeMobileNav = () => { mNav.classList.remove('active'); mOvl.classList.remove('active'); mBtn.querySelector('i').className='fas fa-bars'; document.body.style.overflow=''; };
+    mBtn.addEventListener('click', () => mNav.classList.contains('active') ? closeMobileNav() : openMobileNav());
+    mOvl.addEventListener('click', closeMobileNav);
+    mNav.querySelectorAll('a').forEach(a => a.addEventListener('click', closeMobileNav));
+
+    /* ── Header scroll ── */
+    window.addEventListener('scroll', () => document.getElementById('header').classList.toggle('scrolled', scrollY>80), {passive:true});
+
+    /* ── Scroll to top ── */
+    const stb = document.getElementById('scrollTopBtn');
+    window.addEventListener('scroll', () => stb.classList.toggle('visible', scrollY>500), {passive:true});
+    stb.addEventListener('click', () => window.scrollTo({top:0,behavior:'smooth'}));
+
+    /* ── Scroll animations ── */
+    const scrollIO = new IntersectionObserver((entries, obs) => {
+        entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('animated'); obs.unobserve(e.target); }});
+    }, {threshold: 0.1});
+    document.querySelectorAll('.animate-on-scroll').forEach(el => scrollIO.observe(el));
+
+    /* ── CART STATE ── */
+    let cart = {}; // { itemName: { price, qty } }
+
+    function getCartTotal() {
+        return Object.values(cart).reduce((s, i) => s + i.price * i.qty, 0);
+    }
+    function getCartCount() {
+        return Object.values(cart).reduce((s, i) => s + i.qty, 0);
+    }
+
+    function renderCart() {
+        const list  = document.getElementById('cartItemsList');
+        const empty = document.getElementById('cartEmpty');
+        const footer = document.getElementById('cartFooter');
+        const total = document.getElementById('cartTotal');
+        const badge = document.getElementById('cartBadge');
+        const cartBtn = document.getElementById('cartBtn');
+        const count = getCartCount();
+
+        badge.textContent = count;
+        cartBtn.classList.toggle('has-items', count > 0);
+
+        // Remove old rows
+        list.querySelectorAll('.cart-item-row').forEach(r => r.remove());
+
+        if (count === 0) {
+            empty.style.display = 'block';
+            footer.style.display = 'none';
+            return;
+        }
+        empty.style.display = 'none';
+        footer.style.display = 'block';
+        total.textContent = '₦' + getCartTotal().toLocaleString();
+
+        Object.entries(cart).forEach(([name, item]) => {
+            const row = document.createElement('div');
+            row.className = 'cart-item-row';
+            row.innerHTML = `
+                <span class="cart-item-name">${name}</span>
+                <div class="cart-qty-controls">
+                    <button class="qty-btn" data-name="${name}" data-action="dec">−</button>
+                    <span class="qty-num">${item.qty}</span>
+                    <button class="qty-btn" data-name="${name}" data-action="inc">+</button>
+                </div>
+                <span class="cart-item-price">₦${(item.price * item.qty).toLocaleString()}</span>`;
+            list.appendChild(row);
+        });
+
+        list.querySelectorAll('.qty-btn').forEach(b => b.addEventListener('click', () => {
+            const n = b.dataset.name;
+            if (b.dataset.action === 'inc') {
+                cart[n].qty++;
+            } else {
+                cart[n].qty--;
+                if (cart[n].qty <= 0) delete cart[n];
+            }
+            updateOrderBtns();
+            renderCart();
+        }));
+    }
+
+    function updateOrderBtns() {
+        document.querySelectorAll('.add-to-order-btn').forEach(btn => {
+            const name = btn.dataset.name;
+            const inCart = cart[name] && cart[name].qty > 0;
+            btn.classList.toggle('in-cart', inCart);
+            btn.innerHTML = inCart
+                ? `<i class="fas fa-check"></i> In Order (${cart[name].qty})`
+                : `<i class="fas fa-plus"></i> Add to Order`;
+        });
+    }
+
+    /* ── ADD TO ORDER ── */
+    document.querySelectorAll('.add-to-order-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+            const name  = btn.dataset.name;
+            const price = parseInt(btn.dataset.price, 10);
+            if (cart[name]) {
+                cart[name].qty++;
+            } else {
+                cart[name] = { price, qty: 1 };
+            }
+            updateOrderBtns();
+            renderCart();
+            showToast(`${name} added to your order`, 'success');
+        });
+    });
+
+    /* ── CART PANEL ── */
+    const cartPanel   = document.getElementById('cartPanel');
+    const cartOverlay = document.getElementById('cartOverlay');
+    document.getElementById('cartBtn').addEventListener('click', () => { cartPanel.classList.add('open'); cartOverlay.classList.add('open'); document.body.style.overflow='hidden'; });
+    document.getElementById('cartCloseBtn').addEventListener('click', () => { cartPanel.classList.remove('open'); cartOverlay.classList.remove('open'); document.body.style.overflow=''; });
+    cartOverlay.addEventListener('click', () => { cartPanel.classList.remove('open'); cartOverlay.classList.remove('open'); document.body.style.overflow=''; });
+
+    /* ── MENU SEARCH ── */
+    const searchInput  = document.getElementById('menuSearch');
+    const clearBtn     = document.getElementById('searchClearBtn');
+    const noResultsMsg = document.getElementById('noResultsMsg');
+
+    function runSearch() {
+        const q = searchInput.value.trim().toLowerCase();
+        clearBtn.classList.toggle('visible', q.length > 0);
+        const sections = document.querySelectorAll('.menu-section');
+        let anyVisible = false;
+
+        sections.forEach(section => {
+            const items = section.querySelectorAll('.menu-item');
+            let sectionHasMatch = false;
+            items.forEach(item => {
+                const name = item.querySelector('.menu-item-title').textContent.toLowerCase();
+                const desc = item.querySelector('p').textContent.toLowerCase();
+                const match = !q || name.includes(q) || desc.includes(q);
+                item.classList.toggle('hidden', !match);
+                if (match) sectionHasMatch = true;
+            });
+            section.classList.toggle('all-hidden', !sectionHasMatch);
+            if (sectionHasMatch) anyVisible = true;
+        });
+
+        noResultsMsg.style.display = anyVisible ? 'none' : 'block';
+    }
+
+    searchInput.addEventListener('input', runSearch);
+    clearBtn.addEventListener('click', () => {
+        searchInput.value = '';
+        runSearch();
+        searchInput.focus();
+    });
+
+    /* ── STICKY CATEGORY ACTIVE ON SCROLL ── */
+    const sectionIds = ['starters','mains','sides','desserts','drinks'];
+    const catBtns    = document.querySelectorAll('.category-btn[data-section]');
+
+    // Click to scroll
+    catBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+            const target = document.getElementById(btn.dataset.section);
+            if (target) {
+                const offset = 140;
+                const y = target.getBoundingClientRect().top + window.scrollY - offset;
+                window.scrollTo({ top: y, behavior: 'smooth' });
+            }
+        });
+    });
+
+    // Scroll to highlight active
+    const sectionEls = sectionIds.map(id => document.getElementById(id)).filter(Boolean);
+    window.addEventListener('scroll', () => {
+        let current = sectionIds[0];
+        sectionEls.forEach(sec => {
+            if (sec.getBoundingClientRect().top <= 160) current = sec.id;
+        });
+        catBtns.forEach(btn => btn.classList.toggle('active', btn.dataset.section === current));
+    }, {passive: true});
+
+    /* ── Newsletter ── */
+    document.getElementById('newsletterForm').addEventListener('submit', function(e) {
+        e.preventDefault();
+        showToast("You're subscribed! Watch for exclusive offers.", 'success');
+        this.querySelector('input').value = '';
+    });
+
+    renderCart();
+    </script>
+</body>
+</html>
